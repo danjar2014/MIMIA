@@ -24,3 +24,5 @@ html:not([data-lang=fr]) .sw [data-set=en],html[data-lang=fr] .sw [data-set=fr]{
 .age .pill{display:inline-block;background:var(--brand);color:#fff;border-radius:999px;padding:3px 18px;font-weight:800;box-shadow:0 0 12px rgba(255,122,61,.45)}
 .age img{width:100%;max-width:230px;border-radius:18px;border:2px solid var(--cyan);box-shadow:0 0 16px rgba(45,226,230,.35);margin:12px 0 6px}
 .age p{margin:4px 0;font-size:16px;text-align:left}.age.wide{grid-column:1/-1}.age .two{display:flex;gap:12px;justify-content:center}.age .two img{max-width:46%}
+
+.vid{margin:14px 0;border:2px solid var(--cyan);border-radius:18px;overflow:hidden;box-shadow:0 0 16px rgba(45,226,230,.35);background:#000}.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9}
